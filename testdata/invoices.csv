@@ -1,0 +1,6 @@
+number,customer,due_date,amount_cents,paid
+INV-001,Example Bakery,2026-11-15,125000,false
+INV-002,Sample Studio,2026-12-01,48050,true
+INV-003,Example Bakery,2026-12-20,30000,false
+INV-004,Demo Garage,2027-01-10,99900,false
+INV-005,Test Florist,2026-12-28,7525,false
